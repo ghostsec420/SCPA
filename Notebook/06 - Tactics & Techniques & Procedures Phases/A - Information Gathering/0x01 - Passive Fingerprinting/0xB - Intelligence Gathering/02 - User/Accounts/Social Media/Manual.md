@@ -67,7 +67,7 @@
 
 ### User Search
 
-- [User Search](https://usersearch.org)
+- [User Search](https://usersearch.com/)
 
 ### Instant Username Search
 
